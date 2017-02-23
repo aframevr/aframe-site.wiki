@@ -18,14 +18,7 @@ Within `<div class="tweets">`, we can simply paste Twitter links. We do not have
 
 If there is something that someone made that wasn't shared through Twitter, we can add a normal link and image. The script at the end can automatically add links for Twitter and GitHub usernames if we do `twitter:username` or `github:username`. This saves some work in adding links.
 
-### Create GIFs
-
-If you need to create a GIF, take a video capture of your screen, then use `ffmpeg` and `gifsicle`:
-
 ```
-ffmpeg -i in.mp4 -s 600x400 -pix_fmt rgb24 -r 7 -f gif - | gifsicle --optimize=3 --delay=6 > out.gif
-```
-
 ## Projects
 
 <div class="tweets">
@@ -34,6 +27,14 @@ ffmpeg -i in.mp4 -s 600x400 -pix_fmt rgb24 -r 7 -f gif - | gifsicle --optimize=3
 [Foo Project](https://foo.bar) by twitter:bazman - A qux project.
 
 ![Foo Project](foo.jpg)
+```
+
+### Create GIFs
+
+If you need to create a GIF, take a video capture of your screen, then use `ffmpeg` and `gifsicle`:
+
+```
+ffmpeg -i in.mp4 -s 600x400 -pix_fmt rgb24 -r 7 -f gif - | gifsicle --optimize=3 --delay=6 > out.gif
 ```
 
 ## Process the Post
