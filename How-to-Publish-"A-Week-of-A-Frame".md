@@ -41,6 +41,19 @@ ffmpeg -i in.mp4 -s 600x400 -pix_fmt rgb24 -r 7 -f gif - | gifsicle --optimize=3
 
 Make a backup of the Markdown file. Then do `npm run generateawoa src/_posts/awoa-xx.md` where `xx` is the week number. This will expand all the Twitter links to Twitter embeds and expand Twitter and GitHub usernames to links.
 
+### Add Collage Image
+
+Create a collage image of projects from that week. Take screenshots of various images from the post, make a collage (I use *CollageFactory Free* on OS X) using 3x3 grid with no margin or shadows. Upload the collage image
+to GitHub CDN (i.e., just drag-and-drop the image into any random issue). Add the image to the post's YAML front-matter:
+
+```
+title: "A Week of A-Frame XX"
+image:
+  src: https://cloud.githubusercontent.com/assets/foo.png
+```
+
+This will be used as the meta image for Twitter and Facebook cards.
+
 ## Publish the Post
 
 Git commit and push the post. [a-frobot](https://github.com/a-frobot) will automatically deploy the site.
@@ -55,10 +68,10 @@ A Week of A-Frame XX. This thing <emoji>, that thing <emoji>, some other thing <
 
 Try not to Tweet too cheesy, too cheery, or have too many emojis.
 
-### Collage
+### Attach Collage Image
 
-Add an image to the Tweet using a collage of projects from that week. Take screenshots of various images from the post, make a collage (I use *CollageFactory Free* on OS X) with no margin or shadows, and add it to the Tweet.
+Attach the collage image created before as media to the Tweet, to give it an image.
 
 ### Tag People
 
-Tag ten people on the Tweet that were featured in the post.
+Now that we have an image, tag ten people on the Tweet that were featured in the post.
